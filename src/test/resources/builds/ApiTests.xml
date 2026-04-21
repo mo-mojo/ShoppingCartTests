@@ -1,0 +1,28 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Top Shop Suite" verbose="1">
+
+    <test name="Smoke Tests">
+        <classes>
+            <class name="com.topshop.tests.SmokeTests"/>
+        </classes>
+    </test>
+
+    <test name="Cart Tests">
+        <classes>
+            <class name="com.topshop.tests.CartTests"/>
+        </classes>
+    </test>
+
+    <test name="Cart Items Tests">
+        <classes>
+            <class name="com.topshop.tests.CartItemsTests"/>
+        </classes>
+    </test>
+
+    <test name="Discount Tests">
+        <classes>
+            <class name="com.topshop.tests.DiscountTests"/>
+        </classes>
+    </test>
+
+</suite>

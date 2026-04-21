@@ -1,0 +1,10 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite name="Top Shop UI" verbose="1">
+
+    <test name="UI Tests">
+        <classes>
+            <class name="com.topshop.tests.UITests"/>
+        </classes>
+    </test>
+
+</suite>
