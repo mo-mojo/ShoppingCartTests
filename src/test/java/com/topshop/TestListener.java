@@ -1,5 +1,6 @@
 package com.topshop;
 
+import com.topshop.configs.Environments;
 import com.topshop.utils.DriverFactory;
 import io.qameta.allure.Allure;
 import io.qameta.allure.Attachment;
@@ -22,8 +23,10 @@ public class TestListener implements ITestListener {
     @Override
     public void onTestStart(ITestResult result) {
         log.info(String.join(StringUtils.SPACE, "[Test", result.getMethod().getMethodName(), "STARTED]"));
-        allureFilter.set(new AllureRestAssured());
-        RestAssured.filters(allureFilter.get());
+        if (Environments.enableApiLogs) {
+            allureFilter.set(new AllureRestAssured());
+            RestAssured.filters(allureFilter.get());
+        }
     }
 
     @Override
