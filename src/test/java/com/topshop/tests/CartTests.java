@@ -75,7 +75,7 @@ public class CartTests extends BaseTest {
     @Test(description = "Read non-existent cart returns an error")
     @Severity(SeverityLevel.CRITICAL)
     @Story("Get Cart")
-    public void getNonExistentCartReturns404() {
+    public void getNonExistentCart() {
         ErrorModel error = apiClient.getCart("non-existent-cart", HttpStatus.SC_NOT_FOUND);
         Assert.assertEquals(error.getErrorMessage(), ErrorMessages.CART_NOT_FOUND.getMessage());
     }
